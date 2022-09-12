@@ -4,8 +4,6 @@
 
 ### Short Description
 This is a C-14 Dating calculator. Just enter the percentage of C-14 and get the age of the bone.
-![Boni'sPoster](https://www.proofro.com/other/boni/9.png)
-
 
 ### Full Description
 The formula for radioactive decay is important in radiocarbon dating, which is used to calculate the approximate date a plant or animal died. Radiocarbon dating was discovered in 1949 by Willard Libby, who won a Nobel Prize for his discovery.
