@@ -1,5 +1,5 @@
 # Privacy Policy
-Your privacy is important to us. It is Boni Calc's policy to respect your privacy and comply with any applicable law and regulation regarding any personal information we may collect about you, including across our website, https://github.com/TurquoiseApps/Boni_Calculator/wiki/Privacy-Policy, and other sites we own and operate.
+Your privacy is important to us. It is Boni Calc's policy to respect your privacy and comply with any applicable law and regulation regarding any personal information we may collect about you, including across our website, https://github.com/TurquoiseApps/Boni_Calculator/wiki/Privacy-Policy-for-Boni-Calculator, and other sites we own and operate.
 
 This policy is effective as of 12 September 2022 and was last updated on 12 September 2022.
 
