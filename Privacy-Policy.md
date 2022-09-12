@@ -1,5 +1,5 @@
-#  Privacy Policy for TurquoiseApps
-At TurquoiseApps on Github, accessible from https://github.com/TurquoiseApps/Boni_Calculator/wiki/Privacy-Policy, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by TurquoiseApps on Github and how we use it.
+#  Privacy Policy for Boni Calc
+At Boni Calc on Github, accessible from https://github.com/TurquoiseApps/Boni_Calculator/wiki/Privacy-Policy, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by TurquoiseApps on Github and how we use it.
 
 If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
 
