@@ -21,6 +21,7 @@ You just enter the percentage of Carbon-14 that the bone/plant contains and pres
 ![Screen 6](https://www.proofro.com/other/boni/6.png)
 ![Screen 7](https://www.proofro.com/other/boni/7.png)
 ![Screen 8](https://www.proofro.com/other/boni/8.png)
-https://youtube.com/watch?v=vgM3NnWMJDU?feature=share
 
+### Watch How to Use
+![How to use](https://youtube.com/watch?v=vgM3NnWMJDU?feature=share)
 ### Play Store Download
