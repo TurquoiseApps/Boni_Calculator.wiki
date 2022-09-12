@@ -28,4 +28,4 @@ You just enter the percentage of Carbon-14 that the bone/plant contains and pres
 [Watch video](https://youtube.com/watch?v=vgM3NnWMJDU?feature=share)
 
 ### Play Store Download
-https://play.google.com/store/apps/details?id=com.turquoiseapps.bonicalc
+[Download ](https://play.google.com/store/apps/details?id=com.turquoiseapps.bonicalc)
