@@ -1,5 +1,5 @@
 ## Welcome to Boni Calc on Github!
-![Boni'sPoster](https://www.proofro.com/other/boni/9.png)
+![Boni'sPoster](https://www.proofro.com/other/boni/0.png)
 
 
 ### Short Description
